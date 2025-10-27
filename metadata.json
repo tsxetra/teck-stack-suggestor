@@ -1,0 +1,5 @@
+{
+  "name": "Tech Stack Suggestor",
+  "description": "An AI-powered application that suggests a technology stack (frontend, backend, database) with reasoning based on your project description.",
+  "requestFramePermissions": []
+}
